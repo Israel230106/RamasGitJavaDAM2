@@ -11,7 +11,7 @@ public class Main {
         while (bolas.size() < 5) {
             bolas.add(r.nextInt(49) + 1);
         }
-        System.out.println("¡Suerte en el sorteo, DAM2!");
+        System.out.println("¡Ojala no ganes en el sorteo, tolai!");
         System.out.println("Números principales: " + bolas);
         int complementario = r.nextInt(49) + 1;
         System.out.println("Complementario: " + complementario);
